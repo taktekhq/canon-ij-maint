@@ -1,12 +1,14 @@
 # canon-ij-maint
 
-> Free command-line tool that runs deep cleaning, regular print head cleaning and nozzle checks on Canon PIXMA and MegaTank inkjet printers from Linux, without Canon's driver. Tested on the Canon PIXMA G3010 over USB.
+> Free, open-source (MIT) command-line tool that runs deep cleaning, regular print head cleaning and nozzle checks on Canon PIXMA and MegaTank inkjet printers from Linux, without Canon's driver. Tested on the Canon PIXMA G3010 over USB.
 
 Canon's official Linux driver (cnijfilter2) only offers regular cleaning and a nozzle check. Deep cleaning is otherwise only available from Canon's Windows/macOS software or the printer's buttons. canon-ij-maint sends the same "IVEC" XML maintenance commands as Canon's cmdtocanonij3 filter, with the cleaning type set to "deep" when asked.
 
 ## Install
 
-- Binary (no dependencies; linux-amd64, linux-arm64, linux-386, linux-armv7): by email from nizar@taktek.io
+- Binary (no dependencies): https://github.com/taktekhq/canon-ij-maint/releases/latest/download/canon-ij-maint-linux-amd64 (also linux-arm64, linux-386, linux-armv7)
+- Or with Go 1.22+: `go install github.com/taktekhq/canon-ij-maint/cmd/canon-ij-maint@latest`
+- Go package for other programs: `github.com/taktekhq/canon-ij-maint` (Cleaning, NozzleCheck, SendToQueue)
 
 ## Commands
 
@@ -28,4 +30,5 @@ Canon's official Linux driver (cnijfilter2) only offers regular cleaning and a n
 ## Links
 
 - Website: https://taktek.io/canon-ij-maint/
-- Contact and model reports: nizar@taktek.io
+- Source: https://github.com/taktekhq/canon-ij-maint
+- Issues / model reports: https://github.com/taktekhq/canon-ij-maint/issues
